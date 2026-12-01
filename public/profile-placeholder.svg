@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" fill="none">
+  <defs>
+    <radialGradient id="halo"><stop stop-color="#7850da" stop-opacity=".46"/><stop offset="1" stop-color="#5342a4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="figure" x1="140" y1="77" x2="280" y2="248" gradientUnits="userSpaceOnUse"><stop stop-color="#ad89ff"/><stop offset=".55" stop-color="#7552c7"/><stop offset="1" stop-color="#3e428e"/></linearGradient>
+    <linearGradient id="ring" x1="89" y1="57" x2="330" y2="256" gradientUnits="userSpaceOnUse"><stop stop-color="#ad86ff"/><stop offset="1" stop-color="#586be5"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" stroke="#a893ec" stroke-opacity=".13"/></pattern>
+    <radialGradient id="fade"><stop offset=".36" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+    <mask id="gridFade"><ellipse cx="210" cy="150" rx="210" ry="150" fill="url(#fade)"/></mask>
+    <clipPath id="avatar"><circle cx="210" cy="150" r="91"/></clipPath>
+  </defs>
+  <ellipse cx="210" cy="150" rx="184" ry="147" fill="url(#halo)"/>
+  <path fill="url(#grid)" mask="url(#gridFade)" d="M0 0h420v300H0z"/>
+  <circle cx="210" cy="150" r="130" stroke="#aa86ff" stroke-opacity=".17" stroke-dasharray="3 7"/>
+  <circle cx="210" cy="150" r="109" stroke="url(#ring)" stroke-opacity=".42"/>
+  <circle cx="210" cy="150" r="92" fill="#17132d" stroke="url(#ring)" stroke-opacity=".75" stroke-width="1.5"/>
+  <g clip-path="url(#avatar)">
+    <circle cx="210" cy="128" r="35" fill="url(#figure)"/>
+    <path d="M138 236v-15c0-33 32-55 72-55s72 22 72 55v15l-12 16H150z" fill="url(#figure)"/>
+    <path d="M163 232c0-23 21-44 47-44s47 21 47 44M185 121a26 26 0 0 1 23-20" stroke="#dfcaff" stroke-opacity=".25" stroke-linecap="round"/>
+  </g>
+  <path d="M210 16v14m0 240v14M76 150h14m240 0h14M118 58l8 8m168 168 8 8m0-184-8 8M126 234l-8 8" stroke="#bca4ff" stroke-opacity=".5" stroke-linecap="round"/>
+  <circle cx="300" cy="89" r="4" fill="#b895ff"/><circle cx="122" cy="214" r="4" fill="#826cee"/><circle cx="80" cy="150" r="2.5" fill="#a589fd"/><circle cx="340" cy="150" r="2.5" fill="#8b8df9"/>
+  <path d="M34 86h12m-6-6v12m334 118h12m-6-6v12" stroke="#9c84ef" stroke-opacity=".55"/>
+</svg>

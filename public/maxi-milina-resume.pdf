@@ -1,0 +1,78 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /Regular 4 0 R /Bold 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 5053 >>
+stream
+0.13 0.09 0.24 rg BT /Bold 27 Tf 1 0 0 1 42 798 Tm (Maxi Milina I) Tj ET
+0.30 0.17 0.52 rg BT /Bold 11 Tf 1 0 0 1 42 774 Tm (Aspiring Software Developer | Java Full Stack Developer) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 757 Tm (Theni, Tamil Nadu, India | max02mili@gmail.com | +91 7418957002) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 744 Tm (https://www.linkedin.com/in/maxi-milina02) Tj ET
+0.30 0.17 0.52 rg BT /Bold 10 Tf 1 0 0 1 42 723 Tm (PROFILE) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 707 Tm (Electronics and Communication Engineering graduate with internship and project experience in Java) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 694 Tm (full-stack development. Built responsive interfaces, RESTful APIs, and database-driven applications using) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 681 Tm (object-oriented programming.) Tj ET
+0.30 0.17 0.52 rg BT /Bold 10 Tf 1 0 0 1 42 660 Tm (TECHNICAL SKILLS) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 644 Tm (Programming Languages: Java, JavaScript, SQL) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 631 Tm (Frontend Development: HTML5, CSS3, React.js, Bootstrap) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 618 Tm (Backend Development: Spring Boot, Node.js, Flask, RESTful APIs, JWT Authentication) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 605 Tm (Databases: MySQL, MongoDB) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 592 Tm (Developer Tools: Git, GitHub, VS Code, Eclipse, Vite, Arduino IDE) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 579 Tm (Additional Skills: Object-Oriented Programming, CRUD Operations, API Integration) Tj ET
+0.30 0.17 0.52 rg BT /Bold 10 Tf 1 0 0 1 42 558 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+0.10 0.10 0.17 rg BT /Bold 9.2 Tf 1 0 0 1 42 542 Tm (Full Stack Development Intern | Besant Technologies | December 2025 - June 2026) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 529 Tm (Developed responsive frontend components using React.js, JavaScript, HTML5, CSS3, and Bootstrap.) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 516 Tm (Practiced REST API integration and SQL database connectivity.) Tj ET
+0.10 0.10 0.17 rg BT /Bold 9.2 Tf 1 0 0 1 42 503 Tm (Java Development Intern | Pyroferus Technologies Pvt. Ltd. | February 2024 - March 2024) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 490 Tm (Completed a 45-day Java development internship. Practiced Java programming and object-oriented) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 477 Tm (programming.) Tj ET
+0.30 0.17 0.52 rg BT /Bold 10 Tf 1 0 0 1 42 456 Tm (SELECTED PROJECTS) Tj ET
+0.10 0.10 0.17 rg BT /Bold 9.2 Tf 1 0 0 1 42 440 Tm (Mini Attendance Management System | September 2026) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 427 Tm (A full-stack application for managing employee records, tracking attendance, and calculating overtime.) Tj ET
+0.10 0.10 0.17 rg BT /Bold 9.2 Tf 1 0 0 1 42 414 Tm (Trandit - Restaurant Website | July 2026) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 401 Tm (A responsive restaurant website with interactive navigation and a focus on accessibility and performance.) Tj ET
+0.10 0.10 0.17 rg BT /Bold 9.2 Tf 1 0 0 1 42 388 Tm (Environmental Monitoring System Using IoT and AI | Final Year Project - May 2026) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 375 Tm (An IoT prototype that visualizes live temperature, humidity, and air quality readings in a web dashboard.) Tj ET
+0.30 0.17 0.52 rg BT /Bold 10 Tf 1 0 0 1 42 354 Tm (EDUCATION) Tj ET
+0.10 0.10 0.17 rg BT /Bold 9.2 Tf 1 0 0 1 42 338 Tm (Bachelor of Engineering - Electronics and Communication Engineering) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 325 Tm (Dhaanish Ahmed College of Engineering, Chennai | 2022-2026 | 89%) Tj ET
+0.10 0.10 0.17 rg BT /Bold 9.2 Tf 1 0 0 1 42 312 Tm (Higher Secondary Certificate) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 299 Tm (S.U.M. Higher Secondary School, Theni | 2021-2022 | 88%) Tj ET
+0.30 0.17 0.52 rg BT /Bold 10 Tf 1 0 0 1 42 278 Tm (CERTIFICATIONS) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 262 Tm (Java Full Stack Development | Besant Technologies) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 249 Tm (The Joy of Computing Using Python | IIT Madras NPTEL) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 236 Tm (MongoDB Certification | MongoDB Platform) Tj ET
+0.30 0.17 0.52 rg BT /Bold 10 Tf 1 0 0 1 42 215 Tm (LEADERSHIP & ACHIEVEMENTS) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 199 Tm (President - Placement Department | Dhaanish Ahmed College of Engineering) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 186 Tm (Student Executive Member | Indian Society for Technical Education \(ISTE\)) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 173 Tm (Top 25 Competitor | Smart India Hackathon 2023) Tj ET
+0.10 0.10 0.17 rg BT /Regular 9.2 Tf 1 0 0 1 42 160 Tm (Best Athlete Award \(Running\) | 2023) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000258 00000 n 
+0000000328 00000 n 
+0000000403 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5507
+%%EOF
