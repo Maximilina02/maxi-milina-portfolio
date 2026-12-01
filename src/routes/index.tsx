@@ -157,10 +157,10 @@ function Hero() {
             </div>
             <div className="profile-art">
               <img
-                src="/profile-placeholder.svg"
-                width="420"
-                height="300"
-                alt="Illustrated profile image placeholder"
+                src="/maxi-milina-profile.jpg"
+                width="1086"
+                height="1448"
+                alt="Portrait of Maxi Milina I"
                 fetchPriority="high"
               />
               <span className="floating-code">

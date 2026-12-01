@@ -420,13 +420,17 @@ svg {
 }
 .profile-art {
   position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 7 / 5;
   border: 1px solid #35304d;
   border-radius: 12px;
   background: radial-gradient(ellipse at 46% 40%, #221941, #101021 85%);
 }
 .profile-art img {
-  width: 100%;
+  width: 50%;
   height: auto;
+  border-radius: 8px;
 }
 .floating-code,
 .floating-db {
